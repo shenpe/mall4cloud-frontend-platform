@@ -1,0 +1,16 @@
+{
+  "name": "mall4cloud-frontend-platform",
+  "system": "mall4cloud",
+  "role": "FRONTEND",
+  "description": "平台端管理后台（Vue 3 + Vite + Pinia + Element Plus），通过网关访问平台端接口。",
+  "techStack": "Vue 3.5 / Vite 8 / Pinia / Element Plus / pnpm",
+  "isEntry": false,
+  "allowAgentModify": true,
+  "buildCommand": "pnpm install && pnpm build",
+  "testCommand": "pnpm run lint",
+  "dependsOn": [
+    "mall4cloud-gateway"
+  ],
+  "modules": [],
+  "language": "JavaScript/Vue"
+}
